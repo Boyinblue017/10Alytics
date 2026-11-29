@@ -4,6 +4,8 @@
 
 PulseGrid AI is an interactive Streamlit prototype for exploring synthetic health-system performance data. It helps users compare regional systems across the pandemic timeline, identify potential capacity and workforce pressures, explore efficiency indicators, and simulate hypothetical operational changes.
 
+> **Live dashboard:** [Open PulseGrid AI](https://10alytics-dtjrd2zoiu43nkfmbsk5ar.streamlit.app/)
+
 > **Important:** The dataset is synthetic and intended for a training challenge. Health-system regions and all performance, workforce and spending trajectories are simulated. The application is a demonstration and must not be used as clinical, operational, procurement or policy advice.
 
 ## Table of contents
