@@ -10,7 +10,7 @@ from src.models import build_models_and_summaries, simulate_intervention
 
 st.set_page_config(
     page_title="PulseGrid AI | Healthcare Capacity & Green-Supply Co-Pilot",
-    page_icon="🏥",
+    page_icon="",
     layout="wide",
 )
 
